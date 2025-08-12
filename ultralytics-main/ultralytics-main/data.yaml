@@ -1,0 +1,6 @@
+# 方法1：使用正斜杠 /（推荐，跨平台兼容）
+train: E:/YoloV11/ultralytics-main/ultralytics-main/data/bingren/train/images
+val: E:/YoloV11/ultralytics-main/ultralytics-main/data/bingren/test/images
+
+names: ["敌军","友军","伤员"]
+nc: 3
